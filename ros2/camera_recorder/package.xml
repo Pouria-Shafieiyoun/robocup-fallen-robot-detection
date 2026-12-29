@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>camera_recorder</name>
+  <version>0.1.0</version>
+  <description>Saves frames of the robot head camera for the training dataset</description>
+  <maintainer email="pshafiei@students.uni-mainz.de">Pouria Shafieiyoun</maintainer>
+  <license>AGPL-3.0-only</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

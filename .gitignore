@@ -1,0 +1,20 @@
+# data and training output stay local
+training/data/
+runs/
+*.pt
+*.onnx
+*.mcap
+*.db3
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ROS 2
+build/
+install/
+log/
+
+.vscode/

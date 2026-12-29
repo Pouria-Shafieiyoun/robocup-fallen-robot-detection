@@ -1,0 +1,7 @@
+# paths are relative to this file
+train: data/dataset/images/train
+val: data/dataset/images/val
+test: data/dataset/images/test
+names:
+  0: fallen
+  1: standing
